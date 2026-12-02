@@ -1,0 +1,17 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.env
+.venv/
+__pycache__/
+*.pyc
+data/digest_usage.json
+data/channel_posts.json
+data/subscriptions.json
+data/watches.json
+data/price_alerts.json
+data/user_prefs.json
+data/paid_ids.txt
+data/coingecko_cache.json
+data/binance_spot_symbols.json
+data/bot.log
+data/bot.err.log
+.pytest_cache/
